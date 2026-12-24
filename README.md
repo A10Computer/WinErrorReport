@@ -82,7 +82,7 @@ The tool only reads and does not change any system settings. Use at your own ris
 
 ### License
 
-Freeware: free for private individuals, non-profit associations and schools. Commercial use only with written permission, request via [alpha10.de](https://alpha10.de). R
+Freeware: free for private individuals, non-profit associations and schools. Commercial use only with written permission, request via [alpha10.de](https://alpha10.de).
 
 
 ## Download: 
